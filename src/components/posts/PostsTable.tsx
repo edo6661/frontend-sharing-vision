@@ -104,19 +104,19 @@ export function PostsTable({
           <tr className="border-b border-border bg-surface-subtle">
             <th
               scope="col"
-              className="px-5 py-3 text-xs font-semibold tracking-wider text-ink-secondary uppercase"
+              className="px-4 py-3 text-xs font-semibold tracking-wider text-ink-secondary uppercase sm:px-5"
             >
               Title
             </th>
             <th
               scope="col"
-              className="w-44 px-5 py-3 text-xs font-semibold tracking-wider text-ink-secondary uppercase"
+              className="px-4 py-3 text-xs font-semibold tracking-wider text-ink-secondary uppercase sm:w-44 sm:px-5"
             >
               Category
             </th>
             <th
               scope="col"
-              className="w-44 px-5 py-3 text-right text-xs font-semibold tracking-wider text-ink-secondary uppercase"
+              className="px-4 py-3 text-right text-xs font-semibold tracking-wider text-ink-secondary uppercase sm:w-44 sm:px-5"
             >
               Action
             </th>
@@ -132,7 +132,7 @@ export function PostsTable({
                 key={article.id}
                 className="transition-colors duration-150 hover:bg-canvas/60"
               >
-                <td className="px-5 py-3.5 align-middle">
+                <td className="px-4 py-3.5 align-middle sm:px-5">
                   <Link
                     to={`/posts/${article.id}/edit`}
                     className="font-medium text-ink no-underline transition-colors duration-150 hover:text-accent"
@@ -140,12 +140,12 @@ export function PostsTable({
                     {article.title}
                   </Link>
                 </td>
-                <td className="px-5 py-3.5 align-middle">
+                <td className="px-4 py-3.5 align-middle sm:px-5">
                   <span className="inline-flex items-center rounded-md border border-border bg-surface-subtle px-2.5 py-0.5 text-xs font-medium text-ink-secondary">
                     {article.category}
                   </span>
                 </td>
-                <td className="px-5 py-3.5 text-right align-middle">
+                <td className="px-4 py-3.5 text-right align-middle sm:px-5">
                   {isConfirmingDelete ? (
                     <div className="inline-flex items-center justify-end gap-1.5">
                       <button

@@ -109,7 +109,7 @@ export function ArticleForm({
           />
         </FormField>
 
-        <FormFie  ld
+        <FormField
           id="article-content"
           label="Content"
           count={content.trim().length}

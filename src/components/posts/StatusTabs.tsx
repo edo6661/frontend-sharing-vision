@@ -16,7 +16,7 @@ export function StatusTabs({
     <div
       role="tablist"
       aria-label="Article status filter"
-      className="flex items-center gap-1 border-b border-border"
+      className="flex items-center gap-1 overflow-x-auto border-b border-border"
     >
       {ARTICLE_TABS.map((tab) => {
         const isActive = tab.status === activeStatus;

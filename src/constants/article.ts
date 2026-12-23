@@ -1,6 +1,8 @@
 import type { ArticleStatus } from "../types/article";
 
 export const DEFAULT_PAGE_LIMIT = 10;
+export const PREVIEW_PAGE_LIMIT = 5;
+export const PREVIEW_EXCERPT_LENGTH = 360;
 
 export const ARTICLE_LIMITS = {
   TITLE_MIN: 20,
