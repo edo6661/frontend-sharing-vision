@@ -105,7 +105,7 @@ cp .env.prod.example .env.prod
 docker compose -f docker-compose.prod.yml up -d
 ```
 
-The production compose binds Nginx on `100.68.87.58:3030:80` behind `https://article.edawg.my.id`, with `nginx.conf` handling SPA history fallback (`try_files $uri $uri/ /index.html;`).
+The production compose binds Nginx on `100.68.87.58:3031:80` behind `https://article.edawg.my.id`, with `nginx.conf` handling SPA history fallback (`try_files $uri $uri/ /index.html;`).
 
 ### CI/CD Workflows
 

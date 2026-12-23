@@ -4,4 +4,4 @@ services:
     container_name: article-frontend-prod
     restart: unless-stopped
     ports:
-      - "100.68.87.58:3030:80"
+      - "100.68.87.58:3031:80"
