@@ -1,0 +1,7 @@
+services:
+  frontend:
+    image: ghcr.io/edo6661/frontend-sharing-vision:${IMAGE_TAG:-latest}
+    container_name: article-frontend-prod
+    restart: unless-stopped
+    ports:
+      - "100.68.87.58:3030:80"
