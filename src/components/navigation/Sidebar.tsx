@@ -11,10 +11,6 @@ export function Sidebar() {
       <nav aria-label="Primary" className="flex-1 px-3 py-5">
         <NavItemsList />
       </nav>
-
-      <div className="border-t border-border px-5 py-4 text-xs text-ink-muted">
-        Editorial Workspace
-      </div>
     </aside>
   );
 }

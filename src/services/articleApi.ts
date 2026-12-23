@@ -86,7 +86,7 @@ async function request<T>(
       throw new DOMException("The operation was aborted.", "AbortError");
     }
     throw new ArticleApiError(
-      "Unable to reach the server. Please verify that the API is running.",
+      "Cannot connect to the server. Make sure the backend is running.",
       0,
     );
   }

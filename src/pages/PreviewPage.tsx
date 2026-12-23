@@ -64,7 +64,7 @@ export function PreviewPage() {
     <section className="space-y-6">
       <PageHeader
         title="Preview"
-        description="Published articles presented in an editorial reading layout."
+        description="Browse published articles."
         actions={
           <Link
             to="/posts/new"

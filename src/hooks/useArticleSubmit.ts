@@ -30,8 +30,11 @@ export function useArticleSubmit(
         navigate(payload.status === "draft" ? "/?status=draft" : "/");
       } catch (error) {
         if (isArticleApiError(error)) {
-          setErrorMessage(error.message);
-          setFieldErrors(error.fieldErrors);
+          if (Object.keys(error.fieldErrors).length > 0) {
+            setFieldErrors(error.fieldErrors);
+          } else {
+            setErrorMessage(error.message);
+          }
         } else {
           setErrorMessage(fallbackErrorMessage);
         }

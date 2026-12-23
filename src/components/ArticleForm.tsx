@@ -51,6 +51,8 @@ export function ArticleForm({
     });
   }
 
+  const hasFieldErrors = Object.keys(fieldErrors).length > 0;
+
   return (
     <form
       noValidate
@@ -61,7 +63,7 @@ export function ArticleForm({
       className="rounded-lg border border-border bg-surface p-5 sm:p-8"
     >
       <div className="space-y-6">
-        {errorMessage && <ErrorAlert message={errorMessage} />}
+        {errorMessage && !hasFieldErrors && <ErrorAlert message={errorMessage} />}
 
         <FormField
           id="article-title"
