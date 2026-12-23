@@ -78,7 +78,13 @@ async function request<T>(
         ...init?.headers,
       },
     });
-  } catch {
+  } catch (error) {
+    if (error instanceof DOMException && error.name === "AbortError") {
+      throw error;
+    }
+    if (init?.signal?.aborted) {
+      throw new DOMException("The operation was aborted.", "AbortError");
+    }
     throw new ArticleApiError(
       "Unable to reach the server. Please verify that the API is running.",
       0,
